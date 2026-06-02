@@ -202,11 +202,9 @@ def main():
         )
 
     demo.launch(
-        server_name="127.0.0.1",
-        server_port=5000,
-        share=True,
-        inbrowser=True
-    )
+    server_name="0.0.0.0",
+    server_port=10000
+    )   
 
 
 def _get_file_hashes(uploaded_files: List) -> frozenset:
